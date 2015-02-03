@@ -53,4 +53,4 @@
 
 ### 第12个版本
 时间：`2015-02-03`
-![](https://raw.githubusercontent.com/JackJiang2011/DriodUIBuilder/master/screenshots/2015-02-03.PNG)
+![](https://raw.githubusercontent.com/JackJiang2011/DriodUIBuilder/master/screenshots/2015-02-03.png)
